@@ -1,16 +1,82 @@
-# React + Vite
+# URL Shortener Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Description
 
-Currently, two official plugins are available:
+This is the frontend of the URL Shortener application built using React and Tailwind CSS. It allows users to create short URLs, view all links, and copy them easily.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Input form to create short URLs
+* Display list of all shortened links
+* Copy to clipboard functionality
+* Toast notifications for feedback
+* Responsive UI
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+* React.js
+* Tailwind CSS
+* react-hot-toast
+
+---
+
+## ⚙️ Setup Instructions
+
+### 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/Abhis1605/url-frontend
+```
+
+---
+
+### 2️⃣ Install Dependencies
+
+```bash
+npm install
+```
+
+---
+
+### 3️⃣ Run Application
+
+```bash
+npm run dev
+```
+
+---
+
+## 🔗 Backend Connection
+
+Make sure backend is running on:
+
+```
+http://localhost:5000
+```
+
+Update API base URL if needed:
+
+```
+src/services/api.js
+```
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+├── components/
+│   ├── UrlForm.jsx
+│   ├── UrlList.jsx
+│   ├── UrlItem.jsx
+├── services/
+│   └── api.js
+├── App.jsx
+```
+
+---
