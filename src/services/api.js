@@ -17,3 +17,16 @@ export const shortenUrl = async (originalUrl) => {
 
   return data;
 };
+
+export const getAllUrls = async () => {
+  const res = await fetch(`${BASE_URL}/urls`);
+
+  const data = await res.json();
+
+  if (!res.ok) {
+    throw new Error(data.message || "Failed to fetch URLs");
+  }
+
+  return data;
+};
+

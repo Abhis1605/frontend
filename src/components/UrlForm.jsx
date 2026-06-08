@@ -2,7 +2,7 @@ import { useState } from "react";
 import { shortenUrl } from "../services/api";
 import toast from "react-hot-toast";
 
-function UrlForm() {
+function UrlForm({ refreshUrls }) {
   const [url, setUrl] = useState("");
   const [loading, setLoading] = useState(false);
   const [shortUrl, setShortUrl] = useState("");
@@ -24,6 +24,7 @@ function UrlForm() {
       setUrl("");
 
       toast.success("Short URL created 🎉");
+      refreshUrls()
 
     } catch (error) {
       toast.error(error.message);
